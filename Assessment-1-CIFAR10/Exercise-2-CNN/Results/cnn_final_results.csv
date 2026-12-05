@@ -1,0 +1,8 @@
+Metric,Value
+Final Training Accuracy,84.08222222222223
+Final Validation Accuracy,72.34
+Final Test Accuracy,71.65
+Final Training Loss,0.46035875006251864
+Final Validation Loss,0.9049721496582032
+Final Test Loss,0.9244827717781067
+Trainable Parameters,60362.0
