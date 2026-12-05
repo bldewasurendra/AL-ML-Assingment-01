@@ -1,0 +1,7 @@
+Model,Convolutional Layers,Channels,Experiment Type,Epochs,Batch Size,Optimizer,Learning Rate,Loss Function,Random Seed
+Width Small,2,"16, 32",Width,10,64,Adam,0.001,CrossEntropyLoss,42
+Width Medium,2,"32, 64",Width,10,64,Adam,0.001,CrossEntropyLoss,42
+Width Large,2,"64, 128",Width,10,64,Adam,0.001,CrossEntropyLoss,42
+Depth Shallow,1,32,Depth,10,64,Adam,0.001,CrossEntropyLoss,42
+Depth Medium,2,"32, 32",Depth,10,64,Adam,0.001,CrossEntropyLoss,42
+Depth Deep,3,"32, 32, 32",Depth,10,64,Adam,0.001,CrossEntropyLoss,42
