@@ -1,0 +1,13 @@
+Setting,Value
+Dataset,CIFAR-10
+Training Images,45000
+Validation Images,5000
+Test Images,10000
+Epochs,10
+Batch Size,64
+Optimizer,Adam
+Learning Rate,0.001
+Loss Function,CrossEntropyLoss
+Dropout Rate,0.3
+Rotation,10 degrees
+Translation,10%
